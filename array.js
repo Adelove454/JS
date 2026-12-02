@@ -34,3 +34,5 @@ const result = products.filter(product => product.name.toLowerCase().includes(p.
 console.log(cheap);
 console.log(available);
 console.log(result);
+
+console.log ("This a new change")
